@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "v": "2026-10-27",
- "verified": "27 Oct 2026",
+ "v": "2026-12-31",
+ "verified": "31 Dec 2026",
  "it": {
   "fy": "2025-26",
   "fee": 5000,
@@ -164,9 +164,9 @@
   ],
   "relax": {
    "fy": "2025-26",
-   "aoc4": "2026-12-31",
+   "aoc4": "2027-01-31",
    "mgt7": "2027-01-31",
-   "ref": "MCA General Circular 05/2026"
+   "ref": "MCA General Circulars 07/2026 (AOC-4) & 05/2026 (MGT-7)"
   },
   "pen": {
    "base": 10000,
@@ -905,7 +905,8 @@
    "https://www.mca.gov.in/content/dam/mca-aem-forms/instructionkits/Instruction%20Kit_ADT-1.pdf",
    "https://www.mca.gov.in/content/dam/mca-aem-forms/instructionkits/Instruction_Kit_LLP_Form_No_11.pdf",
    "https://www.mca.gov.in/content/dam/mca-aem-forms/instructionkits/Instruction%20Kit_LLP%20Form%20No.%208.pdf",
-   "https://taxguru.in/company-law/penalty-non-filing-aoc-4-mgt-7-due-date.html"
+   "https://taxguru.in/company-law/penalty-non-filing-aoc-4-mgt-7-due-date.html",
+   "https://a2ztaxcorp.net/wp-content/uploads/2026/12/MCA-GC-30.12.2026.pdf"
   ],
   "inc": [
    "https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/payment2/rates-of-stamp-duty.html",
